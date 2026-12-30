@@ -1,0 +1,207 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>TCS AI Assistant | GenAI Chatbot</title>
+
+    <meta name="description"
+          content="Ask questions and explore TCS annual report information using our AI-powered assistant.">
+
+    <!-- Google Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&display=swap"
+          rel="stylesheet">
+
+    <!-- Main CSS -->
+    <link rel="stylesheet"
+          href="{{ url_for('static', filename='css/style.css') }}">
+</head>
+
+<body>
+
+<div class="app-container">
+
+    <!-- SIDEBAR -->
+    <aside class="sidebar" id="sidebar">
+
+        <div class="sidebar-header">
+            <div class="brand">
+                <div class="brand-logo">T</div>
+
+                <div class="brand-info">
+                    <h2>TCS AI Assistant</h2>
+                    <span>GenAI Document Assistant</span>
+                </div>
+            </div>
+
+            <button class="new-chat-btn" id="newChatBtn">
+                <span>＋</span> New Chat
+            </button>
+        </div>
+
+        <div class="history-section">
+            <p class="section-label">YOUR CONVERSATIONS</p>
+
+            <div class="chat-history" id="chatHistory">
+                <div class="history-empty">
+                    Your recent conversations will appear here.
+                </div>
+            </div>
+        </div>
+
+        <div class="sidebar-footer">
+            <div class="user-profile">
+                <div class="user-avatar">U</div>
+
+                <div class="user-details">
+                    <strong>Guest User</strong>
+                    <span>TCS AI Workspace</span>
+                </div>
+            </div>
+        </div>
+
+    </aside>
+
+
+    <!-- MAIN CHAT AREA -->
+    <main class="main-content">
+
+        <!-- TOP HEADER -->
+        <header class="top-header">
+
+            <div class="header-left">
+                <button class="menu-btn" id="menuBtn"
+                        aria-label="Toggle sidebar">
+                    ☰
+                </button>
+
+                <div>
+                    <h3>AI Chat Assistant</h3>
+                    <span class="online-status">
+                        <span class="status-dot"></span>
+                        AI Assistant Online
+                    </span>
+                </div>
+            </div>
+
+            <div class="header-right">
+                <span class="document-label">
+                    TCS Annual Report
+                </span>
+            </div>
+
+        </header>
+
+
+        <!-- CHAT CONTENT -->
+        <section class="chat-content" id="chatContent">
+
+            <!-- WELCOME SCREEN -->
+            <div class="welcome-screen" id="welcomeScreen">
+
+                <div class="welcome-icon">
+                    ✦
+                </div>
+
+                <p class="welcome-tagline">
+                    YOUR INTELLIGENT DOCUMENT ASSISTANT
+                </p>
+
+                <h1>
+                    Welcome to <span>TCS AI Assistant</span>
+                </h1>
+
+                <p class="welcome-description">
+                    Ask questions about TCS and explore information
+                    from the annual report using artificial intelligence.
+                </p>
+
+
+                <!-- SUGGESTED QUESTIONS -->
+                <div class="suggestion-section">
+
+                    <h3>What would you like to know?</h3>
+
+                    <div class="suggestion-grid">
+
+                        <button class="suggestion-card"
+                                data-question="What are the main business activities of TCS?">
+                            <span class="suggestion-icon">▤</span>
+                            <strong>Business Overview</strong>
+                            <small>Explore TCS business activities</small>
+                        </button>
+
+                        <button class="suggestion-card"
+                                data-question="What are the major services offered by TCS?">
+                            <span class="suggestion-icon">◈</span>
+                            <strong>Services & Solutions</strong>
+                            <small>Understand TCS services</small>
+                        </button>
+
+                        <button class="suggestion-card"
+                                data-question="What are the key highlights of the TCS annual report?">
+                            <span class="suggestion-icon">↗</span>
+                            <strong>Annual Report Highlights</strong>
+                            <small>Discover important information</small>
+                        </button>
+
+                        <button class="suggestion-card"
+                                data-question="What information does the TCS annual report provide about its business strategy?">
+                            <span class="suggestion-icon">◎</span>
+                            <strong>Business Strategy</strong>
+                            <small>Explore company strategy</small>
+                        </button>
+
+                    </div>
+
+                </div>
+
+            </div>
+
+
+            <!-- MESSAGES WILL APPEAR HERE -->
+            <div class="messages-container" id="messagesContainer"></div>
+
+        </section>
+
+
+        <!-- MESSAGE INPUT AREA -->
+        <footer class="chat-footer">
+
+            <div class="input-wrapper">
+
+                <textarea
+                    id="messageInput"
+                    rows="1"
+                    placeholder="Ask anything about TCS..."
+                    aria-label="Enter your question"
+                ></textarea>
+
+                <button id="sendBtn"
+                        class="send-btn"
+                        aria-label="Send message">
+                    ↑
+                </button>
+
+            </div>
+
+            <p class="input-disclaimer">
+                AI-generated answers may contain errors.
+                Verify important information with the TCS annual report.
+            </p>
+
+        </footer>
+
+    </main>
+
+</div>
+
+
+<!-- Main JavaScript -->
+<script src="{{ url_for('static', filename='css/js/code.js') }}"></script>
+</body>
+</html>
