@@ -40,4 +40,7 @@ python app.py
 6. Open `http://127.0.0.1:5000/` in your browser.
 
 ## Note
-The TCS Annual Report PDF and generated FAISS index are not included in this repository. Add the required document and generate the index before running the application.
+- The TCS Annual Report PDF is not included in this repository.
+- The FAISS vector database files are not included and must be generated before running the chatbot.
+- Configure your API keys and other required environment variables in a local `.env` file.
+- Do not upload API keys, passwords, or other sensitive information to GitHub.
